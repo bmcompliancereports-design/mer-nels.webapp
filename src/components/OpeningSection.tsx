@@ -773,7 +773,7 @@ export function OpeningSection({
             preload="auto"
             poster={PROJECT_ASSETS.opening.storefrontPoster1996}
             disablePictureInPicture
-            aria-label="12-second long-exposure time-lapse of Mer-Nel’s Cake House storefront in Los Baños from 1996 daylight to the modern glowing night bakery"
+            aria-label="20-second long-exposure time-lapse of Mer-Nel’s Cake House storefront in Los Baños from 1996 daylight to the modern glowing night bakery"
             className="h-full w-full object-cover object-[50%_40%]"
           >
             <source src={PROJECT_ASSETS.opening.storefrontVideo} type="video/mp4" />
